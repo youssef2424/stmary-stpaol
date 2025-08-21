@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Youth - ST Mary & St Paul HG</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Cairo:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Icon Library (Font Awesome) -->
+  <link rel="stylesheet" href="assets/css/all.min.css" />
+
+  <!-- AOS (Animate On Scroll) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo.png" alt="Church Logo" class="logo" />
+        <div class="brand-text">
+          <strong data-i18n="brandName">ST Mary & St Paul HG</strong>
+          <span class="brand-sub" data-i18n="brandNameAr">كنيسة العذراء مريم والقديس بولس في الحضرة الجديدة</span>
+        </div>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle Menu"><i class="fa fa-bars"></i></button>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="masses.html" data-i18n="nav.masses">Masses &amp; Occasions</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <button id="langToggle" class="icon-btn" data-i18n-aria-label="nav.toggleLanguage"
+          aria-label="Toggle Language"><i class="fa fa-language"></i></button>
+        <button id="searchToggle" class="icon-btn" data-i18n-aria-label="nav.searchServices"
+          aria-label="Search Services"><i class="fa fa-search"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div id="searchBar" class="search-bar" role="search" aria-hidden="true">
+    <div class="container">
+      <input id="serviceSearch" type="search" placeholder="Search services..."
+        data-i18n-placeholder="search.placeholder" />
+      <button id="searchClose" class="icon-btn" aria-label="Close Search"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+  </div>
+
+  <main class="section-padding">
+    <section class="page-landing">
+      <div class="container">
+        <h1 data-i18n="services.card.youth.title">Middle &amp; High School</h1>
+        <p class="history" data-i18n="services.card.youth.meta">Faith, friendship, and growth</p>
+      </div>
+    </section>
+
+    <section class="container" style="padding-top:24px">
+      <div class="grid two" data-aos="fade-up">
+        <div>
+          <h2><i class="fa-solid fa-user-group"></i> Overview</h2>
+          <p data-i18n="service.youth.overview">For middle and high school students: faith formation, fellowship, and
+            service.</p>
+          <h3><i class="fa-regular fa-clock"></i> <span data-i18n="service.youth.scheduleTitle">Schedule</span></h3>
+          <ul>
+            <li data-i18n="service.youth.schedule1">Middle School: Friday 7:00 PM</li>
+            <li data-i18n="service.youth.schedule2">High School: Friday 7:30 PM</li>
+          </ul>
+        </div>
+        <div>
+          <div class="card">
+            <img src="assets/images/gallery-02.jpg" alt="Youth" />
+            <div class="card-body">
+              <p data-i18n="services.card.youth.meta">Faith, friendship, and growth</p>
+              <a class="btn btn-primary" href="masses.html" data-i18n="service.seeUpcoming"
+                data-i18n-aria-label="service.seeUpcoming">See upcoming events</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4 data-i18n="footer.contact">Contact</h4>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+201234567890">+20 123 456 7890</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@stmarystpaulhg.org">info@stmarystpaulhg.org</a>
+          </li>
+          <li><i class="fa-solid fa-location-dot"></i> <span data-i18n="footer.address">Hadra El Gedida, Alexandria,
+              Egypt</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.follow">Follow Us</h4>
+        <div class="social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 data-i18n="footer.about">About</h4>
+        <p data-i18n="footer.aboutText">A big welcoming in the church page -_-.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> <span data-i18n="brandName">ST Mary &amp; St Paul HG</span>. <span
+          data-i18n="footer.rights">All rights reserved.</span></p>
+      <p data-i18n="footer.builtBy">Built &amp; Designed By <a href="mailto:youssefgerges103@gmail.com">Youssef
+          Gerges</a>.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
